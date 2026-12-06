@@ -18,6 +18,13 @@ Releasesから最新版のソースコードをダウンロードしてくださ
 - 未改造のソースコードの無断再配布は禁止します。
 - 改造作品を公式作品として公開することは禁止します。
 
+## ダウンロード
+
+[最新版のソースコードをダウンロード](https://github.com/Takuma110/SuperPakkunLand-Sorce/releases/latest)
+
+[過去のバージョン一覧](https://github.com/Takuma110/SuperPakkunLand-Sorce/releases)
+
+
 ## ゲーム本編
 
 - [日本語版](https://superpakkunland-176.pages.dev)
