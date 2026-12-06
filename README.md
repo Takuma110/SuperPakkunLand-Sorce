@@ -20,7 +20,7 @@ Releasesから最新版のソースコードをダウンロードしてくださ
 
 ## ダウンロード
 
-[最新版のソースコードをダウンロード](https://github.com/Takuma110/SuperPakkunLand-Sorce/releases/latest)
+[最新版のソースコードをダウンロード](https://github.com/Takuma110/SuperPakkunLand-Sorce/releases/download/SuperPakkunLand/SuperPakkunLand_Ver4.45_.JAPAN.sb3)
 
 [過去のバージョン一覧](https://github.com/Takuma110/SuperPakkunLand-Sorce/releases)
 
