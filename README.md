@@ -9,7 +9,7 @@ SuperPakkunLand（SPL）のMOD開発者向けソースコード配布リポジ�
 
 ## 読み込み方法
 
-1. [TurboWarp](https://turbowarp.org/editor) を開きます。
+1. [TurboWarp](https://turbowarp.org/editor?size=1280x720) を開きます。
 2. ダウンロードしたSB3ファイルを読み込みます。
 
 ## 利用条件
