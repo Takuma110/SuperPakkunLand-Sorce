@@ -1,0 +1,2 @@
+# SuperPakkunLand-Sorce
+SuperPakkunLandのMOD開発者向けソースコード配布ページです。
